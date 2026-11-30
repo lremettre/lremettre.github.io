@@ -786,12 +786,15 @@
 
         let launchLabel = '프레젠테이션 시작';
         let launchIcon = '🚀';
-        if (isVideoItem) {
+        if (item.launch_label) {
+          launchLabel = item.launch_label;
+          launchIcon = item.launch_icon || '🚀';
+        } else if (isVideoItem) {
           launchLabel = '전체 영상 재생';
           launchIcon = '🎬';
         } else if (isHtmlItem) {
-          launchLabel = '모바일 가이드 열기';
-          launchIcon = '📱';
+          launchLabel = item.category === 'presentation' ? '웹 앱 실행하기' : '모바일 가이드 열기';
+          launchIcon = item.category === 'presentation' ? '🚀' : '📱';
         } else if (isViewOnly || item.category === 'analysis') {
           launchLabel = '성적서 열람하기';
           launchIcon = '🔍';
@@ -806,13 +809,15 @@
         // 좌상단 핑크 알약 뱃지 (슬라이드 장수 또는 영상 길이)
         const leftPillText = isViewOnly
           ? `🔒 열람전용 · ${item.slide_count || 1}P`
-          : (isHtmlItem
-            ? '🌐 웹 가이드'
-            : (item.category === 'image'
-              ? '🖼️ 이미지'
-              : (item.slide_count
-                ? `${item.slide_count}P 슬라이드`
-                : (item.duration ? `🎬 ${item.duration}` : (item.badge || item.version)))));
+          : (item.pill_label
+            ? item.pill_label
+            : (isHtmlItem
+              ? '🌐 웹 가이드'
+              : (item.category === 'image'
+                ? '🖼️ 이미지'
+                : (item.slide_count
+                  ? `${item.slide_count}P 슬라이드`
+                  : (item.duration ? `🎬 ${item.duration}` : (item.badge || item.version))))));
 
         // 16:9 실제 미리보기 미디어 (PPT 첫 슬라이드 이미지 vs 영상 첫 클립 대표 화면 + 호버 비디오)
         let previewMediaHtml = '';

@@ -575,6 +575,16 @@ def scan_docs():
             "author": "L.REMETTRE BUSINESS GROUP",
             "description": "별도 앱이나 PDF 뷰어 없이 모바일 브라우저에서 바로 열어 6대 챕터 탭 이동, 글자 크기 3단계 조절, 화면 터치 확대까지 지원하는 올인원 인터랙티브 HTML 전산 가이드입니다. 단일 파일 다운로드 후 오프라인에서도 열람할 수 있습니다.",
         },
+        'presentation-르메뜨레데이럭키드로우': {
+            "title": "르메뜨레 데이 럭키드로우 추첨기 (L.ReMeTTRe DAY)",
+            "subtitle": "세미나·행사 무대용 16:9 전체화면 번호 추첨기 · BGM·팡파레·테마 전환·현황판 내장",
+            "badge": "LUCKY DRAW",
+            "author": "L.REMETTRE EVENT GROUP",
+            "description": "르메뜨레 데이 및 오프라인 세미나 현장에서 설치 없이 브라우저 전체화면(F11/F)으로 바로 실행하는 인터랙티브 럭키드로우 추첨기입니다. 참가 인원(1~999명) 설정, 프레젠터 리모컨(Space/→) 추첨, 부재 시 재추첨(R), 당첨 현황판(H), 다크/아이보리 테마, 행사 BGM·팡파레를 단일 HTML로 지원합니다.",
+            "launch_label": "럭키드로우 실행",
+            "launch_icon": "🎉",
+            "pill_label": "🎉 행사 추첨기",
+        },
     }
     for pk, pv in presets_map.items():
         existing_meta[pk] = {**existing_meta.get(pk, {}), **pv}
@@ -797,6 +807,9 @@ def scan_docs():
             item["duration"] = detected_duration
         if "author" in preset:
             item["author"] = preset["author"]
+        for opt_key in ("launch_label", "launch_icon", "pill_label"):
+            if opt_key in preset:
+                item[opt_key] = preset[opt_key]
         if is_view_only:
             item["view_only"] = True
 
