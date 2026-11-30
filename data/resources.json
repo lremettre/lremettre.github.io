@@ -1093,6 +1093,36 @@
     "web_deck_url": "viewer.html?file=docs/05_%EB%B6%84%EC%84%9D_%EC%9E%90%EB%A3%8C/08_%EC%98%A4%ED%81%AC%EB%9D%BC%EB%B8%94%EB%A3%B8_%ED%95%9C%EA%B5%ADSGS_%EB%8C%80%EC%9E%A5%EA%B7%A0_%EC%8B%9C%ED%97%98%EA%B2%80%EC%82%AC%EC%84%B1%EC%A0%81%EC%84%9C.pdf&title=%EC%98%A4%ED%81%AC%EB%9D%BC%20%EB%B8%94%EB%A3%B8%28Okra%20Bloom%29%20%ED%95%9C%EA%B5%AD%20SGS%20%EA%B3%B5%EC%9D%B8%20%EC%8B%9C%ED%97%98%C2%B7%EA%B2%80%EC%82%AC%EC%84%B1%EC%A0%81%EC%84%9C&readonly=1&v=1793924370"
   },
   {
+    "id": "video_material-LDL콜레스테롤과식이섬유",
+    "category": "video_material",
+    "category_name": "영상 자료",
+    "title": "LDL콜레스테롤과 식이 섬유",
+    "subtitle": "영상 자료 공식 아카이브 자료",
+    "version": "v1.0",
+    "date": "2026-11-30",
+    "badge": "영상자료",
+    "tags": [
+      "영상 자료",
+      "v1.0"
+    ],
+    "description": "영상 자료 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: VIDEO",
+      "업데이트 일자: 2026-11-30",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "video": {
+        "url": "docs/06_영상_자료/LDL콜레스테롤과 식이 섬유.mp4",
+        "name": "LDL콜레스테롤과 식이 섬유.mp4",
+        "size": "69.0 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/video_material-LDL콜레스테롤과식이섬유.jpg?v=1796026226",
+    "duration": "10:21",
+    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/LDL%EC%BD%9C%EB%A0%88%EC%8A%A4%ED%85%8C%EB%A1%A4%EA%B3%BC%20%EC%8B%9D%EC%9D%B4%20%EC%84%AC%EC%9C%A0.mp4&title=LDL%EC%BD%9C%EB%A0%88%EC%8A%A4%ED%85%8C%EB%A1%A4%EA%B3%BC%20%EC%8B%9D%EC%9D%B4%20%EC%84%AC%EC%9C%A0&type=video&v=1796026226"
+  },
+  {
     "id": "video_material-펩타이드메인",
     "category": "video_material",
     "category_name": "영상 자료",
