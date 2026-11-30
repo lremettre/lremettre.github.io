@@ -737,6 +737,7 @@ def scan_docs():
                     "version": extract_version(fname),
                     "files": {},
                     "primary_name": clean_title(fname),
+                    "pptx_disk_path": None,
                     "pdf_disk_path": None,
                     "video_disk_path": None,
                     "html_disk_path": None,
@@ -752,6 +753,7 @@ def scan_docs():
                     "name": fname,
                     "size": size_str
                 }
+                groups[group_key]["pptx_disk_path"] = file_path
             elif ext == '.pdf':
                 groups[group_key]["files"]["pdf"] = {
                     "url": rel_file_path,
@@ -803,6 +805,8 @@ def scan_docs():
 
         if ginfo["pdf_disk_path"] and os.path.exists(ginfo["pdf_disk_path"]):
             thumbnail_url, detected_pages = generate_pdf_thumbnail_and_pages(ginfo["pdf_disk_path"], gid)
+        elif ginfo["pptx_disk_path"] and os.path.exists(ginfo["pptx_disk_path"]):
+            thumbnail_url, detected_pages = generate_pptx_thumbnail_and_pages(ginfo["pptx_disk_path"], gid)
         elif ginfo["video_disk_path"] and os.path.exists(ginfo["video_disk_path"]):
             thumbnail_url, detected_duration = generate_video_thumbnail_and_duration(ginfo["video_disk_path"], gid)
         elif ginfo["html_disk_path"]:
@@ -961,4 +965,15 @@ def scan_docs():
     return resources
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description="르메뜨레(L.REMETTRE) 공식 자료실 동기화 엔진")
+    parser.add_argument(
+        "--export-pdf",
+        nargs="+",
+        metavar="PPTX_PATH",
+        help="지정한 PPTX 파일만 수동으로 PDF 변환한 뒤 자료실을 동기화합니다.",
+    )
+    args = parser.parse_args()
+    if args.export_pdf:
+        for pptx_target in args.export_pdf:
+            export_single_pptx_to_pdf(pptx_target)
     scan_docs()
