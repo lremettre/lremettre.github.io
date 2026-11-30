@@ -575,9 +575,9 @@
           <div class="summary-card-top">
             <div class="summary-thumb-mini">
               ${firstThumb
-                ? `<img src="${firstThumb}" alt="${cat.name} 대표 미리보기" loading="lazy">`
-                : `<span class="summary-fallback-icon">${cat.icon}</span>`
-              }
+          ? `<img src="${firstThumb}" alt="${cat.name} 대표 미리보기" loading="lazy">`
+          : `<span class="summary-fallback-icon">${cat.icon}</span>`
+        }
             </div>
             <span class="summary-count-badge">${count}개 자료</span>
           </div>
@@ -698,12 +698,12 @@
       const startPreview = () => {
         if (vid.paused) {
           if (vid.currentTime < 0.5 || vid.currentTime > 6.5) {
-            try { vid.currentTime = 0.8; } catch (e) {}
+            try { vid.currentTime = 0.8; } catch (e) { }
           }
           vid.play().then(() => {
             vid.classList.add('playing-preview');
             if (chipText) chipText.textContent = '첫 클립 재생 중...';
-          }).catch(() => {});
+          }).catch(() => { });
         }
       };
 
@@ -807,12 +807,12 @@
         const leftPillText = isViewOnly
           ? `🔒 열람전용 · ${item.slide_count || 1}P`
           : (isHtmlItem
-              ? '🌐 웹 가이드'
-              : (item.category === 'image'
-                  ? '🖼️ 이미지'
-                  : (item.slide_count
-                      ? `${item.slide_count}P 슬라이드`
-                      : (item.duration ? `🎬 ${item.duration}` : (item.badge || item.version)))));
+            ? '🌐 웹 가이드'
+            : (item.category === 'image'
+              ? '🖼️ 이미지'
+              : (item.slide_count
+                ? `${item.slide_count}P 슬라이드`
+                : (item.duration ? `🎬 ${item.duration}` : (item.badge || item.version)))));
 
         // 16:9 실제 미리보기 미디어 (PPT 첫 슬라이드 이미지 vs 영상 첫 클립 대표 화면 + 호버 비디오)
         let previewMediaHtml = '';
@@ -848,10 +848,10 @@
         const previewChipText = isHtmlItem
           ? '모바일 가이드 미리보기'
           : (item.category === 'image'
-              ? '이미지 미리보기'
-              : ((isViewOnly || item.category === 'analysis' || item.category === 'document')
-                  ? '첫 페이지 미리보기'
-                  : '첫 슬라이드 미리보기'));
+            ? '이미지 미리보기'
+            : ((isViewOnly || item.category === 'analysis' || item.category === 'document')
+              ? '첫 페이지 미리보기'
+              : '첫 슬라이드 미리보기'));
 
         const previewChipHtml = isVideoItem
           ? `<div class="card-preview-chip video-chip">
@@ -1059,7 +1059,7 @@
           }
           window.location.href = targetUrl.href;
         }
-      } catch (err) {}
+      } catch (err) { }
     });
 
     // 앱 복귀(visibilitychange / focus / online) 시 실시간 백그라운드 자료 동기화
