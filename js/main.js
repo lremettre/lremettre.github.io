@@ -78,11 +78,11 @@
       defaultThumb: ''
     },
     {
-      key: 'forms',
-      name: '각종 양식',
-      eyebrow: 'OFFICIAL FORMS',
+      key: 'video_material',
+      name: '영상 자료',
+      eyebrow: 'VIDEO ARCHIVE',
       tone: 'tone-lavender',
-      icon: '📋',
+      icon: '🎞️',
       defaultThumb: ''
     },
     {
@@ -756,6 +756,7 @@
         const isVideoItem =
           item.category === 'event_video' ||
           item.category === 'review_video' ||
+          item.category === 'video_material' ||
           (item.downloads && Boolean(item.downloads.video) && !item.downloads.pdf && !item.downloads.pptx);
 
         const isHtmlItem = Boolean(

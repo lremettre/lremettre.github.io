@@ -2,13 +2,13 @@
 # -*- coding: utf-8 -*-
 """
 르메뜨레(L.REMETTRE) 공식 자료실 자동 동기화 & 미리보기 썸네일 생성 엔진 (v2.0 White Edition)
-- 6대 공식 카테고리 체계:
+- 7대 공식 카테고리 체계:
   01_프레젠테이션_강의 (프레젠테이션&강의)
   02_문서_자료 (문서 자료)
   03_행사_영상 (행사 영상)
   04_후기_영상 (후기 영상)
   05_분석_자료 (분석 자료)
-  06_각종_양식 (각종 양식)
+  06_영상_자료 (영상 자료)
   07_이미지_자료 (이미지 자료)
 - 모든 PDF/PPTX의 첫 슬라이드(1페이지)와 MP4 영상의 첫 클립 고해상도 썸네일을
   assets/thumbs/ 폴더에 자동 추출하여 카드 미리보기를 100% 보장합니다.
@@ -28,7 +28,7 @@ DOCS_DIR = os.path.join(SCRIPT_DIR, "docs")
 THUMBS_DIR = os.path.join(SCRIPT_DIR, "assets", "thumbs")
 OUTPUT_JSON = os.path.join(SCRIPT_DIR, "data", "resources.json")
 
-# 6대 공식 카테고리 폴더명 매핑 규칙
+# 7대 공식 카테고리 폴더명 매핑 규칙
 CATEGORY_MAP = {
     "01_프레젠테이션_강의": {"category": "presentation", "name": "프레젠테이션&강의", "badge": "강의/발표"},
     "presentations": {"category": "presentation", "name": "프레젠테이션&강의", "badge": "강의/발표"},
@@ -37,11 +37,10 @@ CATEGORY_MAP = {
     "03_홍보_브로슈어": {"category": "document", "name": "문서 자료", "badge": "공식문서"},
     "03_행사_영상": {"category": "event_video", "name": "행사 영상", "badge": "행사영상"},
     "04_후기_영상": {"category": "review_video", "name": "후기 영상", "badge": "후기영상"},
-    "05_영상 자료": {"category": "review_video", "name": "후기 영상", "badge": "후기영상"},
-    "05.영상 자료": {"category": "review_video", "name": "후기 영상", "badge": "후기영상"},
     "05_분석_자료": {"category": "analysis", "name": "분석 자료", "badge": "데이터분석"},
-    "06_각종_양식": {"category": "forms", "name": "각종 양식", "badge": "공식양식"},
-    "04_공식_서식": {"category": "forms", "name": "각종 양식", "badge": "공식양식"},
+    "06_영상_자료": {"category": "video_material", "name": "영상 자료", "badge": "영상자료"},
+    "05_영상 자료": {"category": "video_material", "name": "영상 자료", "badge": "영상자료"},
+    "05.영상 자료": {"category": "video_material", "name": "영상 자료", "badge": "영상자료"},
     "07_이미지_자료": {"category": "image", "name": "이미지 자료", "badge": "이미지"},
 }
 
@@ -298,7 +297,7 @@ def scan_docs():
         "03_행사_영상",
         "04_후기_영상",
         "05_분석_자료",
-        "06_각종_양식",
+        "06_영상_자료",
         "07_이미지_자료"
     ]:
         os.makedirs(os.path.join(DOCS_DIR, default_folder), exist_ok=True)
@@ -595,14 +594,14 @@ def scan_docs():
         if not cat_info:
             if "행사" in top_folder:
                 cat_info = {"category": "event_video", "name": "행사 영상", "badge": "행사영상"}
-            elif "후기" in top_folder or "영상" in top_folder or "video" in top_folder.lower():
+            elif "후기" in top_folder:
                 cat_info = {"category": "review_video", "name": "후기 영상", "badge": "후기영상"}
+            elif "영상" in top_folder or "video" in top_folder.lower():
+                cat_info = {"category": "video_material", "name": "영상 자료", "badge": "영상자료"}
             elif "분석" in top_folder:
                 cat_info = {"category": "analysis", "name": "분석 자료", "badge": "데이터분석"}
             elif "문서" in top_folder or "성적서" in top_folder or "브로슈어" in top_folder:
                 cat_info = {"category": "document", "name": "문서 자료", "badge": "공식문서"}
-            elif "양식" in top_folder or "서식" in top_folder:
-                cat_info = {"category": "forms", "name": "각종 양식", "badge": "공식양식"}
             elif "이미지" in top_folder or "사진" in top_folder or "image" in top_folder.lower():
                 cat_info = {"category": "image", "name": "이미지 자료", "badge": "이미지"}
             else:
@@ -832,7 +831,7 @@ def scan_docs():
         "event_video": 2,
         "review_video": 3,
         "analysis": 4,
-        "forms": 5,
+        "video_material": 5,
         "image": 6,
     }
     resources.sort(key=lambda x: (cat_order.get(x["category"], 9), x["id"]), reverse=False)
