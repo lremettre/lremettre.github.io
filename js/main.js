@@ -243,13 +243,18 @@
 
     const quickLinks = document.querySelectorAll('.mobile-quick-deck-link');
     const latestOfficial = officialCandidates[0];
+    const latestViewableOfficial = officialCandidates.find((r) => Boolean(buildViewerUrlForItem(r))) || null;
 
     if (latestOfficial) {
       const verInfo = extractVersionInfo(latestOfficial);
       const verNum = verInfo.raw;
       const verUpper = `V${verNum}`;
       const slideCount = latestOfficial.slide_count || HERO_STAGE_DECKS[0].pages;
-      const officialViewerUrl = buildViewerUrlForItem(latestOfficial) || HERO_STAGE_DECKS[0].viewerUrl;
+      const viewerSource = (latestOfficial && buildViewerUrlForItem(latestOfficial)) ? latestOfficial : latestViewableOfficial;
+      const officialViewerUrl =
+        (viewerSource && buildViewerUrlForItem(viewerSource)) ||
+        (latestOfficial.downloads && latestOfficial.downloads.pptx && latestOfficial.downloads.pptx.url) ||
+        HERO_STAGE_DECKS[0].viewerUrl;
       const officialThumb = latestOfficial.thumbnail || HERO_STAGE_DECKS[0].thumb;
       const officialDisplayTitle =
         latestOfficial.title && latestOfficial.title.includes('공식 세미나')
@@ -366,6 +371,7 @@
       (r) =>
         r.category === 'presentation' &&
         r.thumbnail &&
+        Boolean(buildViewerUrlForItem(r)) &&
         !(r.downloads && r.downloads.video && !r.downloads.pdf && !r.downloads.pptx)
     );
     const pickedIds = new Set();

@@ -42,7 +42,7 @@ c:\Users\kty50\OneDrive\lremettre-hub\
 ### 방법 A. [기본 동작] 백그라운드 무인 자동 동기화 & 배포 (`watch_docs.py`)
 Windows 로그인 시 백그라운드에서 **`watch_docs.py`** 감시 데몬이 콘솔 창 없이 자동 실행됩니다.
 1. 새로운 PPTX, PDF, MP4, 이미지, Excel 파일을 `docs/01_프레젠테이션_강의` 등 해당 카테고리 폴더에 넣거나 기존 파일을 수정·저장합니다.
-2. 저장이 완료되고 **15초가 지나면** 감시기가 자동으로 **PPTX→PDF 변환 + 첫 화면 썸네일 생성 + `data/resources.json` 갱신 + PWA 캐시 버전 갱신 + GitHub Pages 배포**까지 무인으로 완료합니다.
+2. 저장이 완료되고 **15초가 지나면** 감시기가 자동으로 **첫 화면 썸네일 생성 + `data/resources.json` 갱신 + PWA 캐시 버전 갱신 + GitHub Pages 배포**까지 무인으로 완료합니다. *(PPTX 저장 시 자동 PDF 생성은 비활성화되어 있으며, 꼭 필요한 경우에만 `python sync_resources.py --export-pdf "<PPTX 경로>"`로 수동 변환합니다.)*
 3. 설치형 PWA 앱에서도 **삭제·재설치 없이** 앱을 열거나 화면으로 돌아올 때 즉시 최신 자료가 자동 반영됩니다.
 
 ---

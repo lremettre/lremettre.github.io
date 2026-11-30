@@ -17,7 +17,10 @@
 import os
 import re
 import io
+import sys
 import json
+import zipfile
+import argparse
 import datetime
 import subprocess
 import urllib.parse
@@ -195,6 +198,89 @@ def generate_image_thumbnail(image_path, group_key):
         return None
     return _versioned_thumb_url(thumb_rel_url, thumb_full_path)
 
+def generate_pptx_thumbnail_and_pages(pptx_path, group_key):
+    """
+    PDF가 없는 PPTX 파일에서 PDF를 생성하지 않고 직접 슬라이드 수와 1번 슬라이드 썸네일을 추출합니다.
+    - 슬라이드 수: PPTX ZIP 내부 ppt/slides/slideN.xml 개수 기반
+    - 1번 슬라이드 썸네일: Windows PowerPoint COM으로 1번 슬라이드만 JPG 직접 내보내기(ReadOnly, WithWindow=False),
+      실패 시 또는 비-Windows 환경에서는 PPTX 내장 docProps/thumbnail.jpeg 폴백
+    """
+    os.makedirs(THUMBS_DIR, exist_ok=True)
+    thumb_filename = f"{group_key}.jpg"
+    thumb_full_path = os.path.join(THUMBS_DIR, thumb_filename)
+    thumb_rel_url = f"assets/thumbs/{thumb_filename}"
+    page_count = None
+
+    try:
+        with zipfile.ZipFile(pptx_path, "r") as zf:
+            slide_entries = [
+                n for n in zf.namelist()
+                if re.match(r'^ppt/slides/slide\d+\.xml$', n)
+            ]
+            if slide_entries:
+                page_count = len(slide_entries)
+    except Exception as e:
+        print(f"[PPTX 슬라이드 수 읽기 스킵] {os.path.basename(pptx_path)}: {e}")
+
+    need_gen = not os.path.exists(thumb_full_path) or (
+        _effective_mtime(pptx_path) > _effective_mtime(thumb_full_path)
+    )
+    if need_gen:
+        exported = False
+        if sys.platform == "win32":
+            ppt_app = None
+            pres = None
+            try:
+                import win32com.client
+                try:
+                    import pythoncom
+                    pythoncom.CoInitialize()
+                except Exception:
+                    pass
+                ppt_app = win32com.client.Dispatch("PowerPoint.Application")
+                pres = ppt_app.Presentations.Open(
+                    os.path.abspath(pptx_path),
+                    ReadOnly=True,
+                    WithWindow=False,
+                )
+                if pres.Slides.Count > 0:
+                    page_count = int(pres.Slides.Count)
+                    pres.Slides(1).Export(os.path.abspath(thumb_full_path), "JPG", 960, 540)
+                    exported = os.path.exists(thumb_full_path)
+                    if exported:
+                        print(f"[PPTX 첫 슬라이드 썸네일 생성] {os.path.basename(pptx_path)} -> {thumb_rel_url} ({page_count}P)")
+            except Exception as e:
+                print(f"[PPTX COM 썸네일 추출 폴백] {os.path.basename(pptx_path)}: {e}")
+            finally:
+                if pres is not None:
+                    try:
+                        pres.Saved = -1
+                    except Exception:
+                        pass
+                    try:
+                        pres.Close()
+                    except Exception:
+                        pass
+                if ppt_app is not None:
+                    try:
+                        if ppt_app.Presentations.Count == 0:
+                            ppt_app.Quit()
+                    except Exception:
+                        pass
+
+        if not exported:
+            try:
+                with zipfile.ZipFile(pptx_path, "r") as zf:
+                    if "docProps/thumbnail.jpeg" in zf.namelist():
+                        raw_bytes = zf.read("docProps/thumbnail.jpeg")
+                        with Image.open(io.BytesIO(raw_bytes)) as im:
+                            im.convert("RGB").save(thumb_full_path, format="JPEG", quality=88, optimize=True)
+                        print(f"[PPTX 내장 썸네일 추출] {os.path.basename(pptx_path)} -> {thumb_rel_url}")
+            except Exception as e:
+                print(f"[PPTX 내장 썸네일 스킵] {os.path.basename(pptx_path)}: {e}")
+
+    return _versioned_thumb_url(thumb_rel_url, thumb_full_path), page_count
+
 def _export_pptx_to_pdf_without_exit_covers(ppt_app, rf_path, target_pdf):
     """
     PPTX 원본 파일은 전혀 수정하지 않은 채(ReadOnly), PDF 변환 시에만
@@ -285,6 +371,43 @@ def _export_pptx_to_pdf_without_exit_covers(ppt_app, rf_path, target_pdf):
             print(f" -> PDF 포스터 후처리 스킵: {p_err}")
 
 
+def export_single_pptx_to_pdf(pptx_path):
+    """
+    필요한 경우 수동 명령(`python sync_resources.py --export-pdf <PPTX 경로>`)으로만
+    지정한 단일 PPTX 파일을 PDF로 변환합니다. (자동 일괄 변환에서는 호출하지 않습니다.)
+    """
+    abs_pptx = os.path.abspath(pptx_path if os.path.isabs(pptx_path) else os.path.join(SCRIPT_DIR, pptx_path))
+    if not os.path.exists(abs_pptx) or not abs_pptx.lower().endswith('.pptx'):
+        print(f"[수동 PDF 변환 실패] 유효한 PPTX 파일을 찾을 수 없습니다: {pptx_path}")
+        return False
+
+    target_pdf = os.path.splitext(abs_pptx)[0] + '.pdf'
+    import win32com.client
+    try:
+        import pythoncom
+        pythoncom.CoInitialize()
+    except Exception:
+        pass
+
+    ppt_app = None
+    try:
+        ppt_app = win32com.client.Dispatch("PowerPoint.Application")
+        print(f"[PPTX -> PDF 수동 변환] {os.path.basename(abs_pptx)}...")
+        _export_pptx_to_pdf_without_exit_covers(ppt_app, abs_pptx, target_pdf)
+        print(f" -> 수동 변환 완료: {os.path.basename(target_pdf)}")
+        return True
+    except Exception as c_err:
+        print(f" -> 수동 변환 실패: {c_err}")
+        return False
+    finally:
+        if ppt_app is not None:
+            try:
+                if ppt_app.Presentations.Count == 0:
+                    ppt_app.Quit()
+            except Exception:
+                pass
+
+
 def scan_docs():
     if not os.path.exists(DOCS_DIR):
         print(f"Docs folder not found: {DOCS_DIR}")
@@ -311,46 +434,9 @@ def scan_docs():
     except Exception as e:
         print(f"[대용량 파일 압축 스킵] {e}")
 
-    # 0-1. PPTX 파일 중 PDF가 없거나 PPTX가 PDF보다 최신인 파일 자동 PDF 변환
-    #      (ReadOnly=True, WithWindow=False 옵션으로 파워포인트에 파일이 열려 있어도 안전하게 변환)
-    try:
-        import win32com.client
-        try:
-            import pythoncom
-            pythoncom.CoInitialize()
-        except Exception:
-            pass
-        ppt_app = None
-        for r_root, r_dirs, r_files in os.walk(DOCS_DIR):
-            r_dirs.sort()
-            r_files.sort()
-            if "_original_backups" in r_root:
-                continue
-            for rf in r_files:
-                if rf.lower().endswith('.pptx') and not rf.startswith('~$'):
-                    rf_path = os.path.join(r_root, rf)
-                    target_pdf = os.path.join(r_root, os.path.splitext(rf)[0] + '.pdf')
-                    need_convert = (not os.path.exists(target_pdf)) or (
-                        os.path.getmtime(rf_path) > os.path.getmtime(target_pdf) + 1.0
-                    )
-                    if need_convert:
-                        try:
-                            if ppt_app is None:
-                                ppt_app = win32com.client.Dispatch("PowerPoint.Application")
-                            action_tag = "신규 변환" if not os.path.exists(target_pdf) else "수정 감지 재변환"
-                            print(f"[PPTX -> PDF {action_tag}] {rf}...")
-                            _export_pptx_to_pdf_without_exit_covers(ppt_app, rf_path, target_pdf)
-                            print(f" -> 변환 완료: {os.path.basename(target_pdf)}")
-                        except Exception as c_err:
-                            print(f" -> 변환 실패: {c_err}")
-        if ppt_app is not None:
-            try:
-                if ppt_app.Presentations.Count == 0:
-                    ppt_app.Quit()
-            except Exception:
-                pass
-    except Exception:
-        pass
+    # 0-1. PPTX 자동 PDF 변환 비활성화:
+    #      PPTX만 업로드할 때 자동으로 PDF가 생성되지 않도록 하며,
+    #      PDF가 꼭 필요한 경우에만 `python sync_resources.py --export-pdf <PPTX 경로>`로 수동 변환합니다.
 
     # 기존 resources.json 커스텀 메타데이터 보존
     existing_meta = {}

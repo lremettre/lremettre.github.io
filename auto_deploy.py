@@ -3,7 +3,7 @@
 """
 르메뜨레(L.REMETTRE) 원클릭 자동 동기화 및 깃허브 배포 통합 스크립트
 1. 대용량 파일 자동 최적화/압축 (100MB 초과 방지)
-2. PPTX 자동 PDF 변환(수정본 재변환 포함) 및 data/resources.json 갱신
+2. 신규/수정 자료 스캔, 썸네일 생성 및 data/resources.json 갱신 (PPTX 자동 PDF 변환 비활성화)
 3. 실제 변경 사항 감지 시에만 PWA Service Worker(sw.js) 캐시 버전 자동 갱신
 4. Git 자동 스테이징, 커밋 및 깃허브 푸시 (오프라인 복구 및 3회 재시도 지원)
 """
