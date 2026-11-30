@@ -282,6 +282,41 @@
     "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_2027_%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%202027%20%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98&v=1795999468"
   },
   {
+    "id": "presentation-르메뜨레2027칭다오여행프로모션교부용2PV10",
+    "category": "presentation",
+    "category_name": "프레젠테이션&강의",
+    "title": "르메뜨레 2027 칭다오 여행 프로모션 교부용 2P V1.0",
+    "subtitle": "프레젠테이션&강의 공식 아카이브 자료",
+    "version": "V1.0",
+    "date": "2026-11-30",
+    "badge": "강의/발표",
+    "tags": [
+      "프레젠테이션&강의",
+      "V1.0"
+    ],
+    "description": "프레젠테이션&강의 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: PDF, PPTX",
+      "업데이트 일자: 2026-11-30",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "pdf": {
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_2027_칭다오 여행 프로모션_교부용_2P_V1.0.pdf",
+        "name": "르메뜨레_2027_칭다오 여행 프로모션_교부용_2P_V1.0.pdf",
+        "size": "253.0 KB"
+      },
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_2027_칭다오 여행 프로모션_교부용_2P_V1.0.pptx",
+        "name": "르메뜨레_2027_칭다오 여행 프로모션_교부용_2P_V1.0.pptx",
+        "size": "698.7 KB"
+      }
+    },
+    "thumbnail": "assets/thumbs/presentation-르메뜨레2027칭다오여행프로모션교부용2PV10.jpg?v=1795999515",
+    "slide_count": 2,
+    "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_2027_%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98_%EA%B5%90%EB%B6%80%EC%9A%A9_2P_V1.0.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%202027%20%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%20%EA%B5%90%EB%B6%80%EC%9A%A9%202P%20V1.0&v=1795999514"
+  },
+  {
     "id": "presentation-르메뜨레마케팅플랜V22",
     "category": "presentation",
     "category_name": "프레젠테이션&강의",
