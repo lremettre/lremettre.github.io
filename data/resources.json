@@ -6,7 +6,7 @@
     "title": "변화하는 시대, 리더십의 진짜 온도",
     "subtitle": "앞장서서 빨리 갈 것인가, 함께 끝까지 갈 것인가",
     "version": "v1.1",
-    "date": "2026-12-01",
+    "date": "2026-07-22",
     "badge": "MASTERCLASS",
     "tags": [
       "프레젠테이션&강의",
@@ -20,11 +20,6 @@
       "웹 브라우저 즉시 재생 + 네이티브 PPTX/PDF 원클릭 다운로드"
     ],
     "downloads": {
-      "pdf": {
-        "url": "docs/01_프레젠테이션_강의/변화하는시대_리더십의진짜온도_v1.1.pdf",
-        "name": "변화하는시대_리더십의진짜온도_v1.1.pdf",
-        "size": "525.8 KB"
-      },
       "pptx": {
         "url": "docs/01_프레젠테이션_강의/변화하는시대_리더십의진짜온도_v1.1.pptx",
         "name": "변화하는시대_리더십의진짜온도_v1.1.pptx",
@@ -217,7 +212,7 @@
     "title": "르메뜨레 2027 칭다오 여행 프로모션",
     "subtitle": "프레젠테이션&강의 공식 아카이브 자료",
     "version": "v1.0",
-    "date": "2026-12-01",
+    "date": "2026-11-30",
     "badge": "강의/발표",
     "tags": [
       "프레젠테이션&강의",
@@ -225,16 +220,11 @@
     ],
     "description": "프레젠테이션&강의 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
     "key_points": [
-      "지원 포맷: PDF, PPTX",
-      "업데이트 일자: 2026-12-01",
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-11-30",
       "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
     ],
     "downloads": {
-      "pdf": {
-        "url": "docs/01_프레젠테이션_강의/르메뜨레_2027_칭다오 여행 프로모션.pdf",
-        "name": "르메뜨레_2027_칭다오 여행 프로모션.pdf",
-        "size": "1.9 MB"
-      },
       "pptx": {
         "url": "docs/01_프레젠테이션_강의/르메뜨레_2027_칭다오 여행 프로모션.pptx",
         "name": "르메뜨레_2027_칭다오 여행 프로모션.pptx",
@@ -242,8 +232,7 @@
       }
     },
     "thumbnail": "assets/thumbs/presentation-르메뜨레2027칭다오여행프로모션.jpg?v=1796081738",
-    "slide_count": 8,
-    "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_2027_%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%202027%20%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%97%AC%ED%96%89%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98&v=1796081719"
+    "slide_count": 8
   },
   {
     "id": "presentation-르메뜨레2027칭다오여행프로모션교부용2PV10",
@@ -341,6 +330,36 @@
     },
     "thumbnail": "assets/thumbs/presentation-르메뜨레마케팅플랜V22.jpg?v=1796081737",
     "slide_count": 27,
+    "author": "L.REMETTRE BUSINESS GROUP"
+  },
+  {
+    "id": "presentation-르메뜨레마케팅플랜V35",
+    "category": "presentation",
+    "category_name": "프레젠테이션&강의",
+    "title": "르메뜨레 공식 마케팅 플랜 (V3.5)",
+    "subtitle": "르메뜨레 비즈니스 보상 체계 · 직급 로드맵 · 수익 플랜 공식 발표 자료",
+    "version": "V3.5",
+    "date": "2026-12-03",
+    "badge": "MARKETING V3.5",
+    "tags": [
+      "프레젠테이션&강의",
+      "V3.5"
+    ],
+    "description": "르메뜨레 비즈니스 보상 플랜, 직급 승급 기준 및 수익 구조를 한눈에 볼 수 있도록 정리한 11페이지 V3.5 공식 마케팅 플랜 프레젠테이션입니다.",
+    "key_points": [
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-12-03",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_마케팅플랜_V3.5.pptx",
+        "name": "르메뜨레_마케팅플랜_V3.5.pptx",
+        "size": "3.6 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/presentation-르메뜨레마케팅플랜V35.jpg?v=1796285027",
+    "slide_count": 11,
     "author": "L.REMETTRE BUSINESS GROUP"
   },
   {
@@ -472,7 +491,7 @@
     "title": "르메뜨레 전산 따라하기 세미나 튜토리얼 (16:9)",
     "subtitle": "신규 회원가입 · 로그인 · USDT 입금 · 제품 구매 · 출금 · P2P 송금 전 과정 안내",
     "version": "v1.0",
-    "date": "2026-12-01",
+    "date": "2026-11-25",
     "badge": "TUTORIAL PPT",
     "tags": [
       "프레젠테이션&강의",
@@ -480,16 +499,11 @@
     ],
     "description": "르메뜨레 전산 사이트(lremettre.cn)의 6대 핵심 기능(회원가입, 로그인·홈, USDT BEP20 입금/충전, 패키지 구매, 출금 신청, P2P 송금·전환)을 실제 모바일 화면과 큰 글씨로 정리한 33페이지 세미나 교육용 프레젠테이션입니다.",
     "key_points": [
-      "지원 포맷: PDF, PPTX",
-      "업데이트 일자: 2026-12-01",
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-11-25",
       "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
     ],
     "downloads": {
-      "pdf": {
-        "url": "docs/01_프레젠테이션_강의/르메뜨레_전산튜토리얼_세미나용_16x9.pdf",
-        "name": "르메뜨레_전산튜토리얼_세미나용_16x9.pdf",
-        "size": "2.0 MB"
-      },
       "pptx": {
         "url": "docs/01_프레젠테이션_강의/르메뜨레_전산튜토리얼_세미나용_16x9.pptx",
         "name": "르메뜨레_전산튜토리얼_세미나용_16x9.pptx",
@@ -498,8 +512,7 @@
     },
     "thumbnail": "assets/thumbs/presentation-르메뜨레전산튜토리얼세미나용16x9.jpg?v=1796081738",
     "slide_count": 33,
-    "author": "L.REMETTRE BUSINESS GROUP",
-    "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_%EC%A0%84%EC%82%B0%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC_%EC%84%B8%EB%AF%B8%EB%82%98%EC%9A%A9_16x9.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EC%A0%84%EC%82%B0%20%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0%20%EC%84%B8%EB%AF%B8%EB%82%98%20%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC%20%2816%3A9%29&v=1796081729"
+    "author": "L.REMETTRE BUSINESS GROUP"
   },
   {
     "id": "presentation-르메뜨레프레젠테이션v21SP에디션",
@@ -508,7 +521,7 @@
     "title": "르메뜨레 공식 프레젠테이션 (v2.1 SP 에디션)",
     "subtitle": "소이 펩타이드(SP) 초저분자 세포 영양 & 비즈니스 스페셜 에디션",
     "version": "v2.1",
-    "date": "2026-12-01",
+    "date": "2026-11-05",
     "badge": "SP EDITION",
     "tags": [
       "프레젠테이션&강의",
@@ -521,11 +534,6 @@
       "인터넷 연결 환경에서 원클릭 조회 및 다운로드 가능"
     ],
     "downloads": {
-      "pdf": {
-        "url": "docs/01_프레젠테이션_강의/르메뜨레 프레젠테이션_v2.1_SP에디션.pdf",
-        "name": "르메뜨레 프레젠테이션_v2.1_SP에디션.pdf",
-        "size": "4.1 MB"
-      },
       "pptx": {
         "url": "docs/01_프레젠테이션_강의/르메뜨레 프레젠테이션_v2.1_SP에디션.pptx",
         "name": "르메뜨레 프레젠테이션_v2.1_SP에디션.pptx",
@@ -534,8 +542,7 @@
     },
     "thumbnail": "assets/thumbs/presentation-르메뜨레프레젠테이션v21SP에디션.jpg?v=1796081738",
     "slide_count": 30,
-    "author": "L.REMETTRE R&D / BUSINESS GROUP",
-    "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_v2.1_SP%EC%97%90%EB%94%94%EC%85%98.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EA%B3%B5%EC%8B%9D%20%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98%20%28v2.1%20SP%20%EC%97%90%EB%94%94%EC%85%98%29&v=1796081715"
+    "author": "L.REMETTRE R&D / BUSINESS GROUP"
   },
   {
     "id": "presentation-오크라PPT",
