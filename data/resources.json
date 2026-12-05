@@ -333,32 +333,32 @@
     "author": "L.REMETTRE BUSINESS GROUP"
   },
   {
-    "id": "presentation-르메뜨레마케팅플랜V35",
+    "id": "presentation-르메뜨레마케팅플랜V40",
     "category": "presentation",
     "category_name": "프레젠테이션&강의",
-    "title": "르메뜨레 공식 마케팅 플랜 (V3.5)",
+    "title": "르메뜨레 공식 마케팅 플랜 (V4.0)",
     "subtitle": "르메뜨레 비즈니스 보상 체계 · 직급 로드맵 · 수익 플랜 공식 발표 자료",
-    "version": "V3.5",
-    "date": "2026-12-03",
-    "badge": "MARKETING V3.5",
+    "version": "V4.0",
+    "date": "2026-12-05",
+    "badge": "MARKETING V4.0",
     "tags": [
       "프레젠테이션&강의",
-      "V3.5"
+      "V4.0"
     ],
-    "description": "르메뜨레 비즈니스 보상 플랜, 직급 승급 기준 및 수익 구조를 한눈에 볼 수 있도록 정리한 11페이지 V3.5 공식 마케팅 플랜 프레젠테이션입니다.",
+    "description": "르메뜨레 비즈니스 보상 플랜, 직급 승급 기준 및 수익 구조를 한눈에 볼 수 있도록 정리한 11페이지 V4.0 공식 마케팅 플랜 프레젠테이션입니다.",
     "key_points": [
       "지원 포맷: PPTX",
-      "업데이트 일자: 2026-12-03",
+      "업데이트 일자: 2026-12-05",
       "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
     ],
     "downloads": {
       "pptx": {
-        "url": "docs/01_프레젠테이션_강의/르메뜨레_마케팅플랜_V3.5.pptx",
-        "name": "르메뜨레_마케팅플랜_V3.5.pptx",
-        "size": "3.6 MB"
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_마케팅플랜_V4.0.pptx",
+        "name": "르메뜨레_마케팅플랜_V4.0.pptx",
+        "size": "228.4 KB"
       }
     },
-    "thumbnail": "assets/thumbs/presentation-르메뜨레마케팅플랜V35.jpg?v=1796285027",
+    "thumbnail": "assets/thumbs/presentation-르메뜨레마케팅플랜V40.jpg?v=1796438076",
     "slide_count": 11,
     "author": "L.REMETTRE BUSINESS GROUP"
   },
