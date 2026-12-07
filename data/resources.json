@@ -551,7 +551,7 @@
     "title": "르메뜨레 오크라(Okra) 제품 프레젠테이션",
     "subtitle": "식물성 뮤실리지 오크라 핵심 원료 및 제품 라인업",
     "version": "v1.0",
-    "date": "2026-10-12",
+    "date": "2026-12-07",
     "badge": "PRODUCT DECK",
     "tags": [
       "프레젠테이션&강의",
@@ -564,16 +564,15 @@
       "공식 고화질 PDF 원본 즉시 다운로드 제공"
     ],
     "downloads": {
-      "pdf": {
-        "url": "docs/01_프레젠테이션_강의/오크라  PPT.pdf",
-        "name": "오크라  PPT.pdf",
-        "size": "68.0 MB"
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/오크라  PPT.pptx",
+        "name": "오크라  PPT.pptx",
+        "size": "52.1 MB"
       }
     },
-    "thumbnail": "assets/thumbs/presentation-오크라PPT.jpg?v=1793855403",
+    "thumbnail": "assets/thumbs/presentation-오크라PPT.jpg?v=1796630358",
     "slide_count": 16,
-    "author": "L.REMETTRE R&D / PRODUCT GROUP",
-    "web_deck_url": "viewer.html?file=docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EC%98%A4%ED%81%AC%EB%9D%BC%20%20PPT.pdf&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EC%98%A4%ED%81%AC%EB%9D%BC%28Okra%29%20%EC%A0%9C%ED%92%88%20%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98&v=1791777473"
+    "author": "L.REMETTRE R&D / PRODUCT GROUP"
   },
   {
     "id": "document-르메뜨레전산튜토리얼모바일가이드",
