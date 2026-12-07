@@ -515,6 +515,35 @@
     "author": "L.REMETTRE BUSINESS GROUP"
   },
   {
+    "id": "presentation-르메뜨레펩타이드체험사례V10",
+    "category": "presentation",
+    "category_name": "프레젠테이션&강의",
+    "title": "르메뜨레 펩타이드 체험사례 V1.0",
+    "subtitle": "프레젠테이션&강의 공식 아카이브 자료",
+    "version": "V1.0",
+    "date": "2026-12-07",
+    "badge": "강의/발표",
+    "tags": [
+      "프레젠테이션&강의",
+      "V1.0"
+    ],
+    "description": "프레젠테이션&강의 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-12-07",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_펩타이드_체험사례_V1.0.pptx",
+        "name": "르메뜨레_펩타이드_체험사례_V1.0.pptx",
+        "size": "858.6 KB"
+      }
+    },
+    "thumbnail": "assets/thumbs/presentation-르메뜨레펩타이드체험사례V10.jpg?v=1796632149",
+    "slide_count": 3
+  },
+  {
     "id": "presentation-르메뜨레프레젠테이션v21SP에디션",
     "category": "presentation",
     "category_name": "프레젠테이션&강의",
