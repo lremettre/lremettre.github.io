@@ -604,6 +604,35 @@
     "author": "L.REMETTRE R&D / PRODUCT GROUP"
   },
   {
+    "id": "presentation-오크라제품강의자료01",
+    "category": "presentation",
+    "category_name": "프레젠테이션&강의",
+    "title": "오크라 제품 강의 자료 01",
+    "subtitle": "프레젠테이션&강의 공식 아카이브 자료",
+    "version": "v1.0",
+    "date": "2026-12-08",
+    "badge": "강의/발표",
+    "tags": [
+      "프레젠테이션&강의",
+      "v1.0"
+    ],
+    "description": "프레젠테이션&강의 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-12-08",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/오크라 제품 강의 자료_01.pptx",
+        "name": "오크라 제품 강의 자료_01.pptx",
+        "size": "33.5 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/presentation-오크라제품강의자료01.jpg?v=1796693854",
+    "slide_count": 25
+  },
+  {
     "id": "document-르메뜨레전산튜토리얼모바일가이드",
     "category": "document",
     "category_name": "문서 자료",
