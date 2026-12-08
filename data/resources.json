@@ -1262,7 +1262,7 @@
     "title": "펩타이드 핵심 요약 영상",
     "subtitle": "영상 자료 공식 아카이브 자료",
     "version": "v1.0",
-    "date": "2026-11-30",
+    "date": "2026-12-08",
     "badge": "영상자료",
     "tags": [
       "영상 자료",
@@ -1271,18 +1271,18 @@
     "description": "영상 자료 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
     "key_points": [
       "지원 포맷: VIDEO",
-      "업데이트 일자: 2026-11-30",
+      "업데이트 일자: 2026-12-08",
       "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
     ],
     "downloads": {
       "video": {
         "url": "docs/06_영상_자료/펩타이드_핵심 요약 영상.mp4",
         "name": "펩타이드_핵심 요약 영상.mp4",
-        "size": "62.3 MB"
+        "size": "69.2 MB"
       }
     },
-    "thumbnail": null,
+    "thumbnail": "assets/thumbs/video_material-펩타이드핵심요약영상.jpg?v=1796704708",
     "duration": "05:51",
-    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C_%ED%95%B5%EC%8B%AC%20%EC%9A%94%EC%95%BD%20%EC%98%81%EC%83%81.mp4&title=%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%ED%95%B5%EC%8B%AC%20%EC%9A%94%EC%95%BD%20%EC%98%81%EC%83%81&type=video&v=1796024202"
+    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C_%ED%95%B5%EC%8B%AC%20%EC%9A%94%EC%95%BD%20%EC%98%81%EC%83%81.mp4&title=%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%ED%95%B5%EC%8B%AC%20%EC%9A%94%EC%95%BD%20%EC%98%81%EC%83%81&type=video&v=1796704706"
   }
 ]
