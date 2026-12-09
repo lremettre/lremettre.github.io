@@ -1226,6 +1226,36 @@
     "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_2027_%EC%B9%AD%EB%8B%A4%EC%98%A4_%EC%82%B4%EA%B5%AC%EB%A7%88%EC%9D%84_%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98_9x16.mp4&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%202027%20%EC%B9%AD%EB%8B%A4%EC%98%A4%20%EC%82%B4%EA%B5%AC%EB%A7%88%EC%9D%84%20%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%209x16&type=video&v=1796095612"
   },
   {
+    "id": "video_material-르메뜨레브랜드필름02가장작은것에서가장큰삶을보다1080p",
+    "category": "video_material",
+    "category_name": "영상 자료",
+    "title": "르메뜨레 브랜드필름02 가장 작은 것에서 가장 큰 삶을 보다 1080p",
+    "subtitle": "영상 자료 공식 아카이브 자료",
+    "version": "v1.0",
+    "date": "2026-12-09",
+    "badge": "영상자료",
+    "tags": [
+      "영상 자료",
+      "v1.0"
+    ],
+    "description": "영상 자료 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: VIDEO",
+      "업데이트 일자: 2026-12-09",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "video": {
+        "url": "docs/06_영상_자료/르메뜨레_브랜드필름02_가장_작은_것에서_가장_큰_삶을_보다_1080p.mp4",
+        "name": "르메뜨레_브랜드필름02_가장_작은_것에서_가장_큰_삶을_보다_1080p.mp4",
+        "size": "70.0 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/video_material-르메뜨레브랜드필름02가장작은것에서가장큰삶을보다1080p.jpg?v=1796808120",
+    "duration": "03:35",
+    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_%EB%B8%8C%EB%9E%9C%EB%93%9C%ED%95%84%EB%A6%8402_%EA%B0%80%EC%9E%A5_%EC%9E%91%EC%9D%80_%EA%B2%83%EC%97%90%EC%84%9C_%EA%B0%80%EC%9E%A5_%ED%81%B0_%EC%82%B6%EC%9D%84_%EB%B3%B4%EB%8B%A4_1080p.mp4&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EB%B8%8C%EB%9E%9C%EB%93%9C%ED%95%84%EB%A6%8402%20%EA%B0%80%EC%9E%A5%20%EC%9E%91%EC%9D%80%20%EA%B2%83%EC%97%90%EC%84%9C%20%EA%B0%80%EC%9E%A5%20%ED%81%B0%20%EC%82%B6%EC%9D%84%20%EB%B3%B4%EB%8B%A4%201080p&type=video&v=1796808119"
+  },
+  {
     "id": "video_material-르메뜨레브랜드홍보영상V411080p",
     "category": "video_material",
     "category_name": "영상 자료",
