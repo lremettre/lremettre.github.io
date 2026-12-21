@@ -6,7 +6,7 @@
     "title": "변화하는 시대, 리더십의 진짜 온도",
     "subtitle": "앞장서서 빨리 갈 것인가, 함께 끝까지 갈 것인가",
     "version": "v1.1",
-    "date": "2026-07-22",
+    "date": "2026-12-21",
     "badge": "MASTERCLASS",
     "tags": [
       "프레젠테이션&강의",
@@ -24,6 +24,11 @@
         "url": "docs/01_프레젠테이션_강의/변화하는시대_리더십의진짜온도_v1.1.pptx",
         "name": "변화하는시대_리더십의진짜온도_v1.1.pptx",
         "size": "3.6 MB"
+      },
+      "video": {
+        "url": "docs/06_영상_자료/01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
+        "name": "01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
+        "size": "82.7 MB"
       }
     },
     "thumbnail": "assets/thumbs/leadership-masterclass.jpg?v=1796081738",
