@@ -5,12 +5,12 @@
     "category_name": "프레젠테이션&강의",
     "title": "변화하는 시대, 리더십의 진짜 온도",
     "subtitle": "앞장서서 빨리 갈 것인가, 함께 끝까지 갈 것인가",
-    "version": "V2.0",
-    "date": "2026-12-21",
+    "version": "v1.1",
+    "date": "2026-07-22",
     "badge": "MASTERCLASS",
     "tags": [
       "프레젠테이션&강의",
-      "V2.0"
+      "v1.1"
     ],
     "description": "르메뜨레 비즈니스 그룹의 코어 에토스(Core Ethos)를 담은 16개 핵심 슬라이드 프레젠테이션입니다. 구성원과 함께 끝까지 완주하는 진짜 리더십의 온도와 신뢰 마케팅을 다룹니다.",
     "key_points": [
@@ -24,11 +24,6 @@
         "url": "docs/01_프레젠테이션_강의/변화하는시대_리더십의진짜온도_v1.1.pptx",
         "name": "변화하는시대_리더십의진짜온도_v1.1.pptx",
         "size": "3.6 MB"
-      },
-      "video": {
-        "url": "docs/06_영상_자료/01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
-        "name": "01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
-        "size": "82.7 MB"
       }
     },
     "thumbnail": "assets/thumbs/leadership-masterclass.jpg?v=1796081738",
@@ -306,6 +301,35 @@
     "launch_icon": "🎉",
     "pill_label": "🎉 행사 추첨기",
     "web_deck_url": "docs/01_%ED%94%84%EB%A0%88%EC%A0%A0%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B0%95%EC%9D%98/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_%EB%8D%B0%EC%9D%B4_%EB%9F%AD%ED%82%A4%EB%93%9C%EB%A1%9C%EC%9A%B0.html?v=1796029211"
+  },
+  {
+    "id": "presentation-르메뜨레리더십과팀분위기빌딩마시멜로챌린지30분특강V20",
+    "category": "presentation",
+    "category_name": "프레젠테이션&강의",
+    "title": "르메뜨레 리더십과 팀분위기 빌딩 마시멜로챌린지 30분특강 V2.0",
+    "subtitle": "프레젠테이션&강의 공식 아카이브 자료",
+    "version": "V2.0",
+    "date": "2026-12-21",
+    "badge": "강의/발표",
+    "tags": [
+      "프레젠테이션&강의",
+      "V2.0"
+    ],
+    "description": "프레젠테이션&강의 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: PPTX",
+      "업데이트 일자: 2026-12-21",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "pptx": {
+        "url": "docs/01_프레젠테이션_강의/르메뜨레_리더십과_팀분위기_빌딩_마시멜로챌린지_30분특강_V2.0.pptx",
+        "name": "르메뜨레_리더십과_팀분위기_빌딩_마시멜로챌린지_30분특강_V2.0.pptx",
+        "size": "306.1 KB"
+      }
+    },
+    "thumbnail": "assets/thumbs/presentation-르메뜨레리더십과팀분위기빌딩마시멜로챌린지30분특강V20.jpg?v=1797815974",
+    "slide_count": 12
   },
   {
     "id": "presentation-르메뜨레마케팅플랜V22",
@@ -1168,6 +1192,36 @@
     "author": "(주)르메뜨레 / 한국에스지에스(주)",
     "view_only": true,
     "web_deck_url": "viewer.html?file=docs/05_%EB%B6%84%EC%84%9D_%EC%9E%90%EB%A3%8C/08_%EC%98%A4%ED%81%AC%EB%9D%BC%EB%B8%94%EB%A3%B8_%ED%95%9C%EA%B5%ADSGS_%EB%8C%80%EC%9E%A5%EA%B7%A0_%EC%8B%9C%ED%97%98%EA%B2%80%EC%82%AC%EC%84%B1%EC%A0%81%EC%84%9C.pdf&title=%EC%98%A4%ED%81%AC%EB%9D%BC%20%EB%B8%94%EB%A3%B8%28Okra%20Bloom%29%20%ED%95%9C%EA%B5%AD%20SGS%20%EA%B3%B5%EC%9D%B8%20%EC%8B%9C%ED%97%98%C2%B7%EA%B2%80%EC%82%AC%EC%84%B1%EC%A0%81%EC%84%9C&readonly=1&v=1793924370"
+  },
+  {
+    "id": "video_material-01리더십교육마시멜로챌린지핵심실험편집한국어자막",
+    "category": "video_material",
+    "category_name": "영상 자료",
+    "title": "01 리더십교육 마시멜로챌린지 핵심실험편집 한국어자막",
+    "subtitle": "영상 자료 공식 아카이브 자료",
+    "version": "v1.0",
+    "date": "2026-12-21",
+    "badge": "영상자료",
+    "tags": [
+      "영상 자료",
+      "v1.0"
+    ],
+    "description": "영상 자료 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: VIDEO",
+      "업데이트 일자: 2026-12-21",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "video": {
+        "url": "docs/06_영상_자료/01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
+        "name": "01_리더십교육_마시멜로챌린지_핵심실험편집_한국어자막.mp4",
+        "size": "82.7 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/video_material-01리더십교육마시멜로챌린지핵심실험편집한국어자막.jpg?v=1797815977",
+    "duration": "05:17",
+    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/01_%EB%A6%AC%EB%8D%94%EC%8B%AD%EA%B5%90%EC%9C%A1_%EB%A7%88%EC%8B%9C%EB%A9%9C%EB%A1%9C%EC%B1%8C%EB%A6%B0%EC%A7%80_%ED%95%B5%EC%8B%AC%EC%8B%A4%ED%97%98%ED%8E%B8%EC%A7%91_%ED%95%9C%EA%B5%AD%EC%96%B4%EC%9E%90%EB%A7%89.mp4&title=01%20%EB%A6%AC%EB%8D%94%EC%8B%AD%EA%B5%90%EC%9C%A1%20%EB%A7%88%EC%8B%9C%EB%A9%9C%EB%A1%9C%EC%B1%8C%EB%A6%B0%EC%A7%80%20%ED%95%B5%EC%8B%AC%EC%8B%A4%ED%97%98%ED%8E%B8%EC%A7%91%20%ED%95%9C%EA%B5%AD%EC%96%B4%EC%9E%90%EB%A7%89&type=video&v=1797813807"
   },
   {
     "id": "video_material-LDL콜레스테롤과식이섬유",

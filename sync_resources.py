@@ -720,10 +720,13 @@ def scan_docs():
             date_str = datetime.datetime.fromtimestamp(mtime).strftime("%Y-%m-%d")
 
             stem = os.path.splitext(fname)[0]
-            if "leadership" in stem.lower() or "리더십" in stem:
+            clean_key = re.sub(r'[^a-zA-Z0-9가-힣]', '', stem)
+            if cat_info["category"] == "presentation" and (
+                "리더십의진짜온도" in clean_key
+                or clean_key.lower().startswith("leadershipmasterclass")
+            ):
                 group_key = "leadership-masterclass"
             else:
-                clean_key = re.sub(r'[^a-zA-Z0-9가-힣]', '', stem)
                 group_key = f"{cat_info['category']}-{clean_key}"
 
             if group_key not in groups:
