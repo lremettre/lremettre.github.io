@@ -1374,6 +1374,36 @@
     "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_%EB%B8%8C%EB%9E%9C%EB%93%9C_%ED%99%8D%EB%B3%B4%EC%98%81%EC%83%81_V4.1_1080p.mp4&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%ED%99%8D%EB%B3%B4%EC%98%81%EC%83%81%20V4.1%201080p&type=video&v=1796795266"
   },
   {
+    "id": "video_material-르메뜨레제자리로코드버전v3휴대폰용",
+    "category": "video_material",
+    "category_name": "영상 자료",
+    "title": "르메뜨레 제자리로 코드버전 v3 휴대폰용",
+    "subtitle": "영상 자료 공식 아카이브 자료",
+    "version": "v3",
+    "date": "2026-12-24",
+    "badge": "영상자료",
+    "tags": [
+      "영상 자료",
+      "v3"
+    ],
+    "description": "영상 자료 공식 자료입니다. 브라우저에서 첫 화면 미리보기 및 전체화면 발표/재생, 보안 다운로드를 지원합니다.",
+    "key_points": [
+      "지원 포맷: VIDEO",
+      "업데이트 일자: 2026-12-24",
+      "브라우저 즉시 열람/재생 및 보안 인증 다운로드 지원"
+    ],
+    "downloads": {
+      "video": {
+        "url": "docs/06_영상_자료/르메뜨레_제자리로_코드버전_v3_휴대폰용.mp4",
+        "name": "르메뜨레_제자리로_코드버전_v3_휴대폰용.mp4",
+        "size": "23.2 MB"
+      }
+    },
+    "thumbnail": "assets/thumbs/video_material-르메뜨레제자리로코드버전v3휴대폰용.jpg?v=1798094046",
+    "duration": "01:58",
+    "web_deck_url": "viewer.html?file=docs/06_%EC%98%81%EC%83%81_%EC%9E%90%EB%A3%8C/%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88_%EC%A0%9C%EC%9E%90%EB%A6%AC%EB%A1%9C_%EC%BD%94%EB%93%9C%EB%B2%84%EC%A0%84_v3_%ED%9C%B4%EB%8C%80%ED%8F%B0%EC%9A%A9.mp4&title=%EB%A5%B4%EB%A9%94%EB%9C%A8%EB%A0%88%20%EC%A0%9C%EC%9E%90%EB%A6%AC%EB%A1%9C%20%EC%BD%94%EB%93%9C%EB%B2%84%EC%A0%84%20v3%20%ED%9C%B4%EB%8C%80%ED%8F%B0%EC%9A%A9&type=video&v=1798084791"
+  },
+  {
     "id": "video_material-펩타이드메인",
     "category": "video_material",
     "category_name": "영상 자료",
